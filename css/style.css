@@ -540,7 +540,7 @@ main {
 
 @media (max-width: 640px) {
   .pub { grid-template-columns: 1fr; gap: 0.8rem; }
-  .pub-thumb { max-width: 260px; }
+  .pub-thumb, .pub-slider { max-width: 260px; }
 }
 
 /* --------------------------------------------------------------------------
