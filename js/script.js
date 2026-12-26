@@ -34,4 +34,20 @@
         : newsToggle.getAttribute('data-label');
     });
   }
+
+  // Rotating publication thumbnails
+  var sliders = document.querySelectorAll('.pub-slider');
+  Array.prototype.forEach.call(sliders, function (slider, s) {
+    var imgs = slider.querySelectorAll('img');
+    if (imgs.length < 2) return;
+    var idx = 0;
+    setTimeout(function () {
+      setInterval(function () {
+        idx = (idx + 1) % imgs.length;
+        Array.prototype.forEach.call(imgs, function (im, i) {
+          im.style.opacity = i === idx ? '1' : '0';
+        });
+      }, 3500);
+    }, s * 700); // stagger so sliders don't flip in unison
+  });
 })();
