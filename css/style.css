@@ -502,6 +502,10 @@ main {
   border-radius: 5px;
 }
 
+@media (max-width: 420px) {
+  .grant-tag { padding: 0.2rem 0.5rem; font-size: 0.7rem; letter-spacing: 0; }
+}
+
 .pub-links {
   display: flex;
   flex-wrap: wrap;
