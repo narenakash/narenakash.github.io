@@ -16,6 +16,8 @@
   --accent-soft: rgba(14, 122, 111, 0.09);
   --badge-text: #92400e;
   --badge-bg: #fef3c7;
+  --grant: #00566e;
+  --grant-line: rgba(0, 86, 110, 0.28);
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
 
@@ -32,6 +34,8 @@
   --accent-soft: rgba(62, 207, 188, 0.1);
   --badge-text: #fbd38d;
   --badge-bg: rgba(251, 211, 141, 0.12);
+  --grant: #7dd3ec;
+  --grant-line: rgba(125, 211, 236, 0.32);
   --shadow: none;
 }
 
@@ -482,6 +486,30 @@ main {
 .badge-accent {
   color: var(--accent);
   background: var(--accent-soft);
+}
+
+/* Grant distinction: hairline label split by a thin rule */
+.grant-tag {
+  display: inline-flex;
+  align-items: stretch;
+  margin-bottom: 0.5rem;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  border: 1px solid var(--grant-line);
+  border-radius: 4px;
+}
+
+.grant-tag span { padding: 0.2rem 0.6rem; color: var(--text-secondary); font-weight: 500; }
+
+.grant-tag span:first-child {
+  color: var(--grant);
+  font-size: 0.66rem;
+  font-weight: 650;
+  line-height: 1.53;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-right: 1px solid var(--grant-line);
 }
 
 .pub-links {
